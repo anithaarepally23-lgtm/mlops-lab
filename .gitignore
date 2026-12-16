@@ -1,0 +1,7 @@
+"data/raw/" , "data/processed/", "models/", ".env"
+Get-Content .gitignore
+"data/raw/" , "data/processed/", "models/", ".env"
+data/raw/
+data/processed/
+models/
+.env
